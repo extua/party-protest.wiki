@@ -1,15 +1,16 @@
 * Title
-* DateTime
-* Series
+* Start DateTime
+* End DateTime
+* Series -> table
 * Description
 * Link (multiple?)
 * Location (coordinates) (map)
 * Location (Category)
 * Category (mtg / pst / pty)
-* Organisation
-* Contact (encrypted yes/no?)
+* Organisation -> org table
+* Contacts (encrypted yes/no?)
 * Verified? true / false
-* Interested number
+ * Interested number
 
 Links
 * Mobilizion
